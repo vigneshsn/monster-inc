@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster Math - Learn Math with Fun!</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.2.4/pixi.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="header">
+            <h1>🎮 Monster Math 🎮</h1>
+            <div id="stats">
+                <span>Points: <span id="points">0</span></span>
+                <span>Level: <span id="level">1</span></span>
+                <button id="voice-toggle" class="voice-btn" title="Toggle Voice Feedback">🔊 Voice ON</button>
+            </div>
+        </div>
+        <div id="canvas-container"></div>
+        <div id="quiz-container" style="display: none;">
+            <div id="quiz-box">
+                <p id="quiz-question"></p>
+                <input type="number" id="answer-input" placeholder="Enter your answer">
+                <button id="submit-btn">Check Answer</button>
+                <p id="feedback"></p>
+            </div>
+        </div>
+        <div id="menu-container">
+            <button id="start-btn" class="menu-btn">Start Game</button>
+            <button id="continue-btn" class="menu-btn" style="display: none;">Continue</button>
+            <button id="level-btn" class="menu-btn">Select Level</button>
+        </div>
+        <div id="level-selector" style="display: none;">
+            <h2>Select Difficulty Level</h2>
+            <button class="level-option" data-level="easy">Easy (Basic Math)</button>
+            <button class="level-option" data-level="medium">Medium (Advanced)</button>
+            <button class="level-option" data-level="hard">Hard (Mixed Challenges)</button>
+            <button id="close-levels" class="menu-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
